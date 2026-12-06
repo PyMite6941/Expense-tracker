@@ -168,7 +168,7 @@ def _enforce_ip_limit(claims: dict, request: Request) -> None:
             status_code=403,
             detail=(
                 f"This license key is already active on its maximum of {limit} "
-                f"devices/IPs. Email greshamd27@gmail.com to reset your activations."
+                f"devices/IPs. Email pymite6941@gmail.com to reset your activations."
             ),
         )
 

@@ -4,7 +4,7 @@ Personal finance app with a CLI mode and a full Streamlit web UI. Tracks expense
 
 **Your data stays on your machine.** Forecasting, anomaly detection and net worth are computed locally — they are arithmetic and need no server. The only feature that transmits anything is the natural-language query, which needs a language model, and only when you press Ask.
 
-**License:** MIT License © 2026 Matt Gresham — see [LICENSE](LICENSE) for details.
+**License:** MIT License © 2026 PyMite6941 — see [LICENSE](LICENSE) for details.
 
 ---
 
@@ -168,7 +168,7 @@ charts and exports, and the pure-maths analytics — runs offline against
 cost money to run: anything calling an LLM, the Vision OCR API, or the CrewAI
 agents. Those are metered per-key and rate-limited server-side.
 
-Payment is USDC on Base network via the store at [grid-store.pages.dev](https://grid-store.pages.dev). After payment, email the tx hash to `greshamd27@gmail.com` with subject `USDC Sub — Pro` or `USDC Sub — Max`. License key arrives by email within a few hours.
+Payment is USDC on Base network via the store at [grid-store.pages.dev](https://grid-store.pages.dev). After payment, email the tx hash to `pymite6941@gmail.com` with subject `USDC Sub — Pro` or `USDC Sub — Max`. License key arrives by email within a few hours.
 
 To issue a key manually (after verifying payment):
 
